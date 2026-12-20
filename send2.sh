@@ -1,0 +1,8 @@
+curl -i http://127.0.0.1:8000/mcp \
+    -H 'Content-Type: application/json' \
+    -H 'Accept: application/json, text/event-stream' \
+    -H 'MCP-Protocol-Version: 2025-11-25' \
+    -d '{
+        "jsonrpc": "2.0",
+        "method": "notifications/initialized"
+    }'
